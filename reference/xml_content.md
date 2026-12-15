@@ -47,6 +47,6 @@ if (rjd3jars::check_java_version(silent = TRUE)) {
 #>     }
 #>     return(rslt)
 #> }
-#> <bytecode: 0x643e04314e10>
+#> <bytecode: 0x58a47542f4d0>
 #> <environment: namespace:rjd3providers>
 ```
