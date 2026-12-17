@@ -1,6 +1,8 @@
 # Changelog
 
-## rjd3providers 3.9.0.9000
+## rjd3providers 3.10.0
+
+CRAN release: 2026-12-16
 
 All notable changes to this project will be documented in this file.
 
